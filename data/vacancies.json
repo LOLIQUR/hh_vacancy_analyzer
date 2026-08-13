@@ -1,0 +1,5 @@
+[
+    {"id": 101, "employer": {"id": 1740}, "name": "Python-разработчик", "salary": {"from": 200000, "to": 300000, "currency": "RUR"}, "alternate_url": "https://hh.ru/vacancy/101", "description": "Разработка бэкенда на Python"},
+    {"id": 102, "employer": {"id": 3529}, "name": "Java-разработчик", "salary": {"from": 180000, "to": 250000, "currency": "RUR"}, "alternate_url": "https://hh.ru/vacancy/102", "description": "Разработка на Java"},
+    {"id": 103, "employer": {"id": 3776}, "name": "Data Scientist", "salary": {"from": 220000, "to": 350000, "currency": "RUR"}, "alternate_url": "https://hh.ru/vacancy/103", "description": "Анализ данных и машинное обучение"}
+]

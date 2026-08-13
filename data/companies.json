@@ -1,0 +1,5 @@
+[
+    {"id": 1740, "name": "Яндекс", "site_url": "https://yandex.ru", "description": "Поисковая система и IT-компания"},
+    {"id": 3529, "name": "Сбербанк", "site_url": "https://sberbank.ru", "description": "Крупнейший банк России"},
+    {"id": 3776, "name": "Тинькофф", "site_url": "https://tinkoff.ru", "description": "Онлайн-банк и экосистема"}
+]
